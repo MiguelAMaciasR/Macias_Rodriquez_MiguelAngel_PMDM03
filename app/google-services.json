@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "820391532808",
+    "project_id": "miguelangel-pmdm03-6747e",
+    "storage_bucket": "miguelangel-pmdm03-6747e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820391532808:android:f12df0432255c3a087f4bd",
+        "android_client_info": {
+          "package_name": "dam.pmdm.macias_rodriquez_miguelangel_pmdm03"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVT_lFt7ORhu4poYCoYg9SpLHuHfONick"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
